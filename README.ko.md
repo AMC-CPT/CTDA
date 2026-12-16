@@ -124,6 +124,23 @@ install.packages(c("sasLM", "MASS", "survival", "nlme", "lattice", "psych", "nne
 
 책에는 싣지 않았고 이 저장소에도 없다. 교수자는 `ksbae@acr.kr` 로 요청한다.
 
+## 책의 판매처
+
+한글판
+
+| 형식 | ISBN | 판매처 | 다른 판매처 |
+|---|---|---|---|
+| 전자책(PDF) | 979-11-222412-3-5 | [유페이퍼](https://acct.upaper.kr/content/1227263) | [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013769561), [YES24](https://www.yes24.com/product/goods/199962756), [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406015129) |
+| 종이책 | 979-11-222412-6-6 | [부크크](https://bookk.co.kr/bookStore/6ae06cf0d1c84bc1ef4d5e2b) | [교보문고](https://product.kyobobook.co.kr/detail/S000222034370), [YES24](https://www.yes24.com/product/goods/199841295), [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=406636859) |
+| 양장본 | 979-11-222955-1-1 | [교보문고](https://product.kyobobook.co.kr/detail/S000221982675) |  |
+
+영문판
+
+| 형식 | ISBN | 판매처 |
+|---|---|---|
+| 종이책(paperback) | 979-11-222587-7-6 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/paperback/product-yv6pgg5.html) |
+| 양장본(hardcover) | 979-11-222955-4-2 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/hardcover/product-575z8wq.html) |
+
 ## 저작권과 라이선스
 
 책 본문의 저작권은 저자와 출판사에 있고 여기에는 본문이 없다. 이 저장소의 코드, 자료,
