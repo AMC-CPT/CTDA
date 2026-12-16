@@ -146,6 +146,7 @@ English edition:
 
 | Format | ISBN | Bookstore |
 |---|---|---|
+| E-book (Kindle) | 979-11-222587-4-5 | [Amazon](https://www.amazon.com/dp/B0HCKL3PTZ) |
 | Paperback | 979-11-222587-7-6 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/paperback/product-yv6pgg5.html) |
 | Hardcover | 979-11-222955-4-2 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/hardcover/product-575z8wq.html) |
 

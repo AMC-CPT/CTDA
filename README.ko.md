@@ -138,6 +138,7 @@ install.packages(c("sasLM", "MASS", "survival", "nlme", "lattice", "psych", "nne
 
 | 형식 | ISBN | 판매처 |
 |---|---|---|
+| 전자책(Kindle) | 979-11-222587-4-5 | [Amazon](https://www.amazon.com/dp/B0HCKL3PTZ) |
 | 종이책(paperback) | 979-11-222587-7-6 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/paperback/product-yv6pgg5.html) |
 | 양장본(hardcover) | 979-11-222955-4-2 | [Lulu Bookstore](https://www.lulu.com/shop/kyun-seop-bae/scientific-inference-in-clinical-trials-with-r/hardcover/product-575z8wq.html) |
 
