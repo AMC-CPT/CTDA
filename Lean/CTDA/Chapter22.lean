@@ -5,6 +5,10 @@ public import Series
 public section
 namespace CTDA.Chapter22
 
+/- 22.1, 22.4 · Standardizing the score covariance and solving for events -/
+alias information_correlation := Series.information_correlation
+alias events_from_drift := Series.events_from_drift
+
 /- 22.2 · Algebraic relation between drift and sample size -/
 alias drift_sample_size := Series.drift_sample_size
 
