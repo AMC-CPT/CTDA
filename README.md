@@ -17,6 +17,8 @@ repository, because the file names, the chapter numbering, the numbers in the
 console output and the data do not change with the language. Only one set of
 code is kept here, so that there is one place to look.
 
+**[Proofs in Lean 4](Lean/README.md)** lists the selected equations and theorems by chapter and shows how to check them locally.
+
 ## Getting started
 
 ```sh
